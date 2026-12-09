@@ -1,0 +1,213 @@
+
+/* =========================================
+   WEB-VERSE STUDIO
+   TERMS & CONDITIONS PAGE
+========================================= */
+
+.terms-page {
+    min-height: 100vh;
+    padding: 145px 6% 100px;
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(190, 155, 180, 0.17),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 90% 85%,
+            rgba(112, 73, 103, 0.08),
+            transparent 30%
+        ),
+        #f6f0ed;
+    color: #382338;
+}
+
+.terms-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* PAGE INTRO */
+
+.terms-eyebrow {
+    display: block;
+    margin-bottom: 25px;
+    color: #98758f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.terms-title {
+    margin: 0;
+    color: #382338;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(55px, 8vw, 90px);
+    font-weight: 400;
+    line-height: 0.98;
+    letter-spacing: -3px;
+}
+
+.terms-title em {
+    color: #98758f;
+    font-weight: 400;
+}
+
+.terms-updated {
+    margin: 25px 0 55px;
+    color: #927e8e;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+}
+
+/* TERMS CONTENT */
+
+.terms-content {
+    padding: 60px 70px;
+    border: 1px solid rgba(93, 59, 85, 0.13);
+    border-radius: 3px;
+    background: #fffaf7;
+    box-shadow: 0 18px 55px rgba(65, 39, 60, 0.055);
+}
+
+.terms-content section {
+    margin-bottom: 42px;
+}
+
+.terms-content section:last-child {
+    margin-bottom: 0;
+}
+
+/* SECTION HEADINGS */
+
+.terms-content h2 {
+    margin: 0 0 17px;
+    color: #523950;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: -0.4px;
+}
+
+/* PARAGRAPHS */
+
+.terms-content p {
+    margin: 0 0 14px;
+    color: #756875;
+    font-size: 13px;
+    line-height: 1.95;
+}
+
+/* LISTS */
+
+.terms-content ul {
+    margin: 14px 0 18px;
+    padding-left: 20px;
+}
+
+.terms-content li {
+    margin-bottom: 9px;
+    padding-left: 5px;
+    color: #756875;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.terms-content li::marker {
+    color: #a17e98;
+}
+
+/* CONTACT SECTION */
+
+.terms-content .terms-contact {
+    margin-top: 55px;
+    padding-top: 35px;
+    border-top: 1px solid rgba(104, 70, 98, 0.17);
+}
+
+.terms-contact strong {
+    color: #523950;
+}
+
+.terms-contact a {
+    color: #886483;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.terms-contact a:hover {
+    color: #493248;
+    text-decoration: underline;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .terms-page {
+        padding: 125px 5% 75px;
+    }
+
+    .terms-content {
+        padding: 45px 35px;
+    }
+
+    .terms-content h2 {
+        font-size: 23px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+
+    .terms-page {
+        padding: 110px 18px 60px;
+    }
+
+    .terms-eyebrow {
+        font-size: 9px;
+        letter-spacing: 1.8px;
+    }
+
+    .terms-title {
+        font-size: 57px;
+    }
+
+    .terms-updated {
+        margin-bottom: 35px;
+    }
+
+    .terms-content {
+        padding: 30px 22px;
+    }
+
+    .terms-content section {
+        margin-bottom: 35px;
+    }
+
+    .terms-content h2 {
+        font-size: 21px;
+    }
+
+    .terms-content p,
+    .terms-content li {
+        font-size: 12px;
+    }
+}
+
+
+.terms-back-link {
+    display: inline-block;
+    margin-top: 30px;
+    color: #765373;
+    font-size: 12px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.terms-back-link:hover {
+    color: #382338;
+}

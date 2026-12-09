@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Page Not Found | Web-Verse Studio</title>
+    <meta name="description" content="The page you're looking for could not be found. Return to Web-Verse Studio.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .error-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            text-align: center;
+            background:
+                radial-gradient(ellipse at 50% 35%, rgba(126, 82, 119, 0.18), transparent 55%),
+                #F7F3F0;
+        }
+
+        .error-content {
+            max-width: 650px;
+        }
+
+        .error-number {
+            font-family: Georgia, serif;
+            font-size: clamp(110px, 22vw, 210px);
+            line-height: 0.9;
+            font-weight: 400;
+            letter-spacing: -12px;
+            color: #68445F;
+        }
+
+        .error-title {
+            margin-top: 30px;
+            font-family: Georgia, serif;
+            font-size: clamp(30px, 5vw, 48px);
+            font-weight: 400;
+            color: #30242F;
+        }
+
+        .error-title em {
+            color: #946E8D;
+            font-weight: 400;
+        }
+
+        .error-description {
+            max-width: 430px;
+            margin: 20px auto 32px;
+            color: #71666F;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .error-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #56384F;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 3px;
+            font-size: 12px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        .error-button:hover {
+            background: #805D78;
+            transform: translateY(-3px);
+        }
+
+        .error-brand {
+            margin-top: 65px;
+            font-size: 10px;
+            letter-spacing: 3px;
+            color: #9B8996;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 480px) {
+            .error-number {
+                letter-spacing: -6px;
+            }
+
+            .error-description {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="error-page">
+        <div class="error-content">
+
+            <div class="error-number">404</div>
+
+            <h1 class="error-title">
+                Lost in the <em>digital space?</em>
+            </h1>
+
+            <p class="error-description">
+                It seems the page you're looking for has moved,
+                disappeared, or never existed. Let's get you back
+                to somewhere familiar.
+            </p>
+
+            <a href="./index.html" class="error-button">
+                Return to Homepage
+            </a>
+
+            <p class="error-brand">Web-Verse Studio</p>
+
+        </div>
+    </main>
+
+</body>
+</html>
