@@ -110,6 +110,61 @@ setTimeout(function() {
   }
 });
 
+const contactForm = document.querySelector(".contact-form");
+const successOverlay = document.getElementById("successOverlay");
+const closeSuccess = document.getElementById("closeSuccess");
+const formError = document.querySelector(".form-error");
+
+contactForm.addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const submitButton = contactForm.querySelector(
+        'button[type="submit"]'
+    );
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending...";
+
+    formError.hidden = true;
+
+    try {
+        const response = await fetch(contactForm.action, {
+            method: "POST",
+            body: new FormData(contactForm),
+            headers: {
+                "Accept": "application/json"
+            }
+        });
+
+        if (response.ok) {
+            contactForm.reset();
+            successOverlay.hidden = false;
+        } else {
+            formError.hidden = false;
+        }
+
+    } catch (error) {
+        formError.hidden = false;
+
+    } finally {
+        submitButton.disabled = false;
+        submitButton.innerHTML =
+            'Send Enquiry <span>↗</span>';
+    }
+});
+
+closeSuccess.addEventListener("click", function () {
+    successOverlay.hidden = true;
+});
+
+successOverlay.addEventListener("click", function (e) {
+    if (e.target === successOverlay) {
+        successOverlay.hidden = true;
+    }
+});
+
+
+
 
 
 const wordRing = document.getElementById("sphereWordRing");
