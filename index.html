@@ -1,742 +1,965 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description" content="Web-Verse Studio creates creative, responsive and user-friendly websites for businesses and individuals in South Africa and beyond.">
     <link rel="canonical" href="https://webversestudio.netlify.app/">
 
-    <!-- Social Media Preview -->
     <meta property="og:title" content="Web-Verse Studio | Web Design & Development">
-
-    <meta property="og:description" content="Creative websites. Thoughtful design. Digital possibilities. We create websites for businesses and individuals.">
-
+    <meta property="og:description" content="Creative websites. Thoughtful design. Digital possibilities.">
     <meta property="og:type" content="website">
-
-    <meta property="og:image" content="https://placehold.co/1200x630/30245F/D9CEF7?text=WEB-VERSE+STUDIO">
-
+    <meta property="og:image" content="https://placehold.co/1200x630/57334F/F7F3F0?text=WEB-VERSE+STUDIO">
     <meta property="og:url" content="https://webversestudio.netlify.app">
 
-    
-
     <meta name="author" content="Web-Verse Studio">
-
     <meta name="robots" content="index, follow">
 
     <title>Web-Verse Studio | Creative Web Design & Development</title>
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-
     <link rel="stylesheet" href="style.css">
 </head>
-  <body>
-    <!-----------Navigation----------->
-    <center>
-    
-<header>
-  <nav class="navbar">
 
-    <a href="#home" class="logo">WEB-VERSE STUDIO</a>
+<body>
 
-    <button class="menu-toggle"
-      aria-label="Open navigation menu"
-      aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+<!-- NAVIGATION -->
 
-    <ul class="nav_links">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
-      <!--<li><a href="#work">Our Work</a></li>-->
-      <li><a href="#pricing">Packages</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+<header class="site-header">
+    <nav class="navbar">
+        <a href="#home" class="logo">WEB-VERSE <span>STUDIO</span></a>
 
-    <a href="#contact" class="nav-button">Let's Talk</a>
+        <button class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-  </nav>
+        <ul class="nav_links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">Our Approach</a></li>
+            <li><a href="#pricing">Packages</a></li>
+            <li><a href="#work">Our Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-button">Let's Talk <span>↗</span></a>
+    </nav>
 </header>
 
-    </center>
-    <!----------------Main Conetent----------------->
-    <main>
-      <!---------------------Hero Section----------------------->
-      <section id="home" class="hero">
-        
-        <div class="background">
 
-          <div>
-          <p class="eyebrow">WEB DESIGN & DEVELOPMENT</p>
+<main>
 
-          <h1>We create digital experiences that <span>make an impact</span></h1>
+<!-- =====================================
+     HERO
+===================================== -->
 
-          <p class="hero-description"> We design and develop beautiful,functional
-            websites that help buisnesses establish their online presence.
-          </p>
+<section class="hero" id="home">
 
-          <!--<a href="#work" class="primary-button">Explore Our Work</a>-->
-          <a href="#pricing" class="primary-button">View Our Packages</a>
-        </div>
-      
+    <div class="hero-watermark" aria-hidden="true">WEB-VERSE</div>
+
+    <div class="hero-sphere-scene">
+
+        <div class="sphere-caption">
+            <span class="caption-line"></span>
+            <span>DESIGN IN MOTION</span>
+            <span class="caption-line"></span>
         </div>
 
-      </section>
+        <div class="sphere-index">01 / DIGITAL EXPERIENCE</div>
+        <div class="sphere-orbit-label">CREATIVE TECHNOLOGY</div>
 
-      <!----------------------About Us--------------------------->
-      <section id="about" class="about">
-        <div class="about-wvs">
-          <div>
-        <h2>About Us</h2>
+        <div class="orbital-ring ring-one"></div>
+        <div class="orbital-ring ring-two"></div>
 
-          <p class="hero-description">
-            We design and develop beautiful, functional
-            websites that help businesses establish their online presence.
-          </p>
-        
-          
-        <p>
-          From simple business websites to custom-coded digital experiences,
-          our goal is to bring ideas to life through thoughtful design,
-          creativity and modern web technologies.
-        </p>
+        <div class="connection-line line-one"></div>
+        <div class="connection-line line-two"></div>
 
-        <p>
-          Whether you're starting a new business or looking to improve
-          your existing online presence, we're here to help you take
-          that next step.
-        </p>
-          </div>
+        <div class="sphere">
+            <div class="sphere-shine"></div>
+        </div>
 
-          <div class="why-choose-us">
-            <!---------------- Why Choose Us ---------------->
-            <p class="eyebrow">WHY WEB-VERSE STUDIO</p>
+        <div class="orbit" id="orbit">
+            <div class="orbit-text" id="orbitText"></div>
+        </div>
 
-            <h2>More Than Just a Website</h2>
-
-            <p class="why-intro">
-              Your website is an important part of your brand.
-              We focus on creating digital experiences that
-              combine thoughtful design, functionality and
-              purpose.
-            </p>
-
-            <div class="why-list">
-
-              <article class="why-card">
-                <h3>Creative Designs</h3>
-                <p>
-                  We create visually appealing website designs
-                  that reflect your brand's identity and help
-                  your business stand out.
-                </p>
-              </article>
-
-              <article class="why-card">
-                <h3>Designed Around You</h3>
-                <p>
-                  Every business is different. We take your
-                  ideas, preferences and goals into consideration
-                  when developing your website.
-                </p>
-              </article>
-
-              <article class="why-card">
-                <h3>User-Friendly Experiences</h3>
-                <p>
-                  We prioritise clear layouts, easy navigation
-                  and responsive designs that work across
-                  different screen sizes.
-                </p>
-              </article>
-
-              <article class="why-card">
-                <h3>Attention to Detail</h3>
-                <p>
-                  From the layout to the smallest design
-                  elements, we focus on creating a polished
-                  and consistent online presence.
-                </p>
-              </article>
-
+        <div class="floating-card card-design">
+            <span class="card-number">01</span>
+            <div>
+                <span class="card-label">CREATIVE DIRECTION</span>
+                <p>Design with purpose.</p>
             </div>
-
-          </div>
-        </div>
-      </section>
-
-
-
-
-      <!----------------------Services Section----------------------->
-      <section id="services" class="services">
-
-        <h2>What We Do</h2>
-        <div class="services-list">
-          <article class="services-card">
-            <h3>Website Design</h3>
-            <p>
-              Beautiful, modern and visually appealing website designs
-              tailored to your brand's identity and business goals.
-            </p>
-          </article>
-
-          <article class="services-card">
-            <h3>
-              Website Development
-            </h3>
-            <p>
-              Responsive and functional websites built using HTML,
-              CSS and JavaScript to provide a smooth user experience
-              across different devices.
-            </p>
-          </article>
-
-          <article class="services-card">
-            <h3>Custom Website Development</h3>
-            <p>
-              Personalised website solutions designed around your
-              specific requirements, ideas and business needs.
-            </p>
-
-          </article>
-
-          <article class="services-card">
-            <h3>Website Maitainance</h3>
-            <p>
-              Website updates, content changes and ongoing support
-              to help keep your website looking good and functioning
-              properly.
-            </p>
-
-          </article>
-
+            <span class="card-symbol">✳</span>
         </div>
 
-      </section>
+        <div class="floating-card card-development">
+            <span class="card-number">02</span>
+            <div>
+                <span class="card-label">WEB DEVELOPMENT</span>
+                <p>Built for possibilities.</p>
+            </div>
+            <span class="card-symbol">↗</span>
+        </div>
 
-<!---------------- Our Process ---------------->
+    </div>
 
-<section id="process" class="process">
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO WEB-VERSE STUDIO</p>
 
-  <p class="eyebrow">HOW WE WORK</p>
+        <h1>
+            We create digital experiences
+            <span>that make an impact.</span>
+        </h1>
 
-  <h2>Bringing Your Ideas to Life</h2>
+        <p class="hero-description">
+            Creative websites. Thoughtful design. Digital possibilities.
+            We bring your ideas to life through meaningful digital experiences.
+        </p>
 
-  <p class="process-intro">
-    We follow a simple and collaborative process
-    to turn your ideas into a functional online
-    experience.
-  </p>
+        <div class="hero-actions">
+            <a href="#pricing" class="primary-button">Explore our packages <span>↗</span></a>
+            <a href="#work" class="text-link">Discover our work <span>↗</span></a>
+        </div>
+    </div>
 
-  <div class="process-list">
-
-    <article class="process-card">
-      <span>01</span>
-      <h3>Let's Talk</h3>
-      <p>
-        We start by understanding your ideas,
-        goals and what you want your website
-        to achieve.
-      </p>
-    </article>
-
-    <article class="process-card">
-      <span>02</span>
-      <h3>Plan & Design</h3>
-      <p>
-        We discuss the website structure,
-        visual direction and project
-        requirements.
-      </p>
-    </article>
-
-    <article class="process-card">
-      <span>03</span>
-      <h3>Build & Develop</h3>
-      <p>
-        We bring the approved design to life
-        through website development and
-        functionality.
-      </p>
-    </article>
-
-    <article class="process-card">
-      <span>04</span>
-      <h3>Review & Launch</h3>
-      <p>
-        We review the finished website,
-        make agreed adjustments and prepare
-        it for launch.
-      </p>
-    </article>
-
-  </div>
+    <div class="hero-scroll">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"></div>
+    </div>
 
 </section>
 
 
+<!-- =====================================
+     ABOUT / PHILOSOPHY
+===================================== -->
 
-<section id="pricing" class="pricing">
+<section class="philosophy-section" id="about">
 
-  <p class="eyebrow">OUR PACKAGES</p>
+    <div class="philosophy-top">
+        <span class="eyebrow">A LITTLE ABOUT US / 01</span>
+        <span class="philosophy-mark">W—V.</span>
+    </div>
 
-  <h2>Websites That Fit Your Vision</h2>
+    <div class="philosophy-content">
 
-  <p class="pricing-intro">
-    Whether you're starting a business, growing your brand
-    or looking for a more specialised digital solution,
-    we offer website packages designed around your goals.
-  </p>
+        <p class="philosophy-kicker">MORE THAN AN ONLINE PRESENCE</p>
 
-  <div class="pricing-list">
+        <h2>
+            Not just websites.<br>
+            <em>Experiences that stay.</em>
+        </h2>
 
-    <!-- STARTER WEBSITE -->
+        <div class="philosophy-bottom">
 
-    <article class="pricing-card">
+            <p>
+                We believe every brand deserves a digital presence that
+                reflects its individuality. At Web-Verse Studio, we combine
+                thoughtful design and purposeful development to create
+                websites that make an impression.
+            </p>
 
-      <span class="package-label">01 / STARTER</span>
+            <div class="philosophy-note">
+                <span>OUR BELIEF</span>
+                <strong>Good design<br>has something to say.</strong>
+                <span class="note-line"></span>
+            </div>
 
-      <h3>Starter Website</h3>
-      <h3>Starter Website</h3>
-<p class="package-price">R500</p>
+        </div>
+    </div>
 
-      <p class="package-description">
-        A simple yet professional online presence for
-        individuals, start-ups and small businesses looking
-        to establish themselves online.
-      </p>
-
-      <h4>What's Included:</h4>
-
-      <ul>
-        <li>Single-page website design</li>
-        <li>Customised colours, fonts and visual styling</li>
-        <li>Home and business introduction section</li>
-        <li>About and business information section</li>
-        <li>Products or services overview</li>
-        <li>Contact information and enquiry section</li>
-        <li>Functional contact or enquiry form</li>
-        <li>WhatsApp and social media links</li>
-        <li>Mobile, tablet and desktop responsiveness</li>
-        <li>Basic SEO setup and page metadata</li>
-        <li>Website functionality and link testing</li>
-      </ul>
-
-      <p class="package-description">
-        <strong>Ideal for:</strong> Freelancers, start-ups,
-        independent professionals and small businesses.
-      </p>
-
-      <button type="button" class="package-button open-form-btn"
-        data-package="Starter Website">
-  Request This Package
-</button>
-
-    </article>
-
-
-    <!-- BUSINESS WEBSITE -->
-
-    <article class="pricing-card featured-package">
-
-      <span class="package-label">02 / BUSINESS</span>
-
-      <h3>Business Website</h3>
-      
-<p class="package-price">R1500</p>
-
-      <p class="package-description">
-        A complete multi-page website designed to help
-        established and growing businesses showcase their
-        brand, communicate their services and connect
-        with potential customers.
-      </p>
-
-      <h4>What's Included:</h4>
-
-      <ul>
-        <li>3–4 professionally designed website pages</li>
-        <li>Custom website design tailored to your brand</li>
-        <li>Home page with business introduction</li>
-        <li>About page with company information</li>
-        <li>Services or products page</li>
-        <li>Contact page with business details</li>
-        <li>Gallery or portfolio where required</li>
-        <li>Functional online enquiry form</li>
-        <li>WhatsApp integration</li>
-        <li>Social media integration</li>
-        <li>Responsive layouts for different devices</li>
-        <li>Basic SEO setup across website pages</li>
-        <li>Navigation and internal page linking</li>
-        <li>Website functionality and compatibility testing</li>
-        <li>Assistance with website deployment</li>
-        <li>2 rounds of design revisions</li>
-      </ul>
-
-      <p class="package-description">
-        <strong>Ideal for:</strong> Restaurants, salons,
-        retailers, construction companies, professional
-        service providers and growing businesses.
-      </p>
-
-      <button type="button" class="package-button open-form-btn"
-        data-package="Business Website">
-  Request This Package
-</button>
-
-    </article>
-
-
-    <!-- CUSTOM WEBSITE -->
-
-    <article class="pricing-card">
-
-      <span class="package-label">03 / PREMIUM</span>
-
-      <h3>Custom Website</h3>
-      <h3>Custom Website</h3>
-<p class="package-price">R2500</p>
-      
-
-      <p class="package-description">
-        A personalised website development solution for
-        clients who require unique designs, specialised
-        functionality or features beyond our standard
-        website packages.
-      </p>
-
-      <h4>What's Included:</h4>
-
-      <ul>
-        <li>Initial project consultation and planning</li>
-        <li>Custom website structure and layout</li>
-        <li>Unique design tailored to project requirements</li>
-        <li>Custom-coded website functionality</li>
-        <li>Additional pages based on project scope</li>
-        <li>Interactive website elements</li>
-        <li>Custom forms and enquiry systems</li>
-        <li>Suitable third-party integrations</li>
-        <li>Database functionality where required</li>
-        <li>Responsive design across supported devices</li>
-        <li>Basic SEO foundations</li>
-        <li>Website testing and quality assurance</li>
-        <li>Deployment and launch assistance</li>
-        <li>Project-specific revisions and support</li>
-      </ul>
-
-      <p class="package-description">
-        <strong>Ideal for:</strong> Organisations, entrepreneurs,
-        specialised businesses and clients with unique
-        website requirements.
-      </p>
-
-      <button type="button" class="package-button open-form-btn"
-        data-package="Custom Website">
-  Request This Package
-</button>
-
-    </article>
-
-  </div>
-
-
-  <!-- ADDITIONAL INFORMATION -->
-
-  <div class="pricing-note">
-
-    <p>
-      <strong>Looking for something different?</strong>
-      We also provide customised website solutions and
-      additional services based on individual project needs.
-    </p>
-
-    <p>
-      Domain registration, website hosting, ongoing maintenance
-      and additional functionality can be quoted separately.
-    </p>
-
-  </div>
-
-
-  <button type="button" class="open-form-btn" id="openForm">
-    Start a Project
-  </button>
+    <div class="philosophy-decoration" aria-hidden="true">W</div>
 
 </section>
 
 
+<!-- =====================================
+     SERVICES
+===================================== -->
 
-      
-      <section id="work" class="work">
-        <h2>Featured Project</h2>
-        
+<section class="services-section" id="services">
+
+    <div class="services-topline">
+        <span class="eyebrow">WHAT WE CREATE / 02</span>
+        <span class="section-side-note">OUR SERVICES — 2026</span>
+    </div>
+
+    <div class="section-heading">
+        <h2>
+            Ideas deserve<br>
+            <em>beautiful execution.</em>
+        </h2>
+
         <p>
-          Explore a selection of creative website design and development projects.
+            From the first visual concept to the final line of code,
+            we create digital experiences with purpose.
         </p>
+    </div>
 
-        <div class="project-list">
-        
-          <article class="project-card">
-            <img src="webverse/caffeine-rush-hp.png" alt="caffeine rush website concept">
+    <div class="service-list">
 
-            <div class="project-info">
-              <p class="project-category">WEBSITE DESIGN</p>
-              <H3>Caffeine Rush</H3>
-              <p>A modern website concept for a cafe bussiness</p>
-              <a href="https://caffeinerushh.netlify.app" target="_blank">View Project</a>
+        <article class="service-row">
+            <span class="service-number">01</span>
+            <div class="service-name">
+                <h3>Website Design</h3>
+                <span>Visual identity · User experience</span>
+            </div>
+            <p>
+                Distinctive, thoughtful designs that bring your brand's
+                personality to life.
+            </p>
+            <span class="service-arrow">↗</span>
+        </article>
 
+        <article class="service-row">
+            <span class="service-number">02</span>
+            <div class="service-name">
+                <h3>Website Development</h3>
+                <span>Structure · Functionality</span>
+            </div>
+            <p>
+                Responsive websites built to look beautiful and work
+                seamlessly across devices.
+            </p>
+            <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service-row">
+            <span class="service-number">03</span>
+            <div class="service-name">
+                <h3>Custom Websites</h3>
+                <span>Tailored · Made for you</span>
+            </div>
+            <p>
+                Custom-coded digital solutions shaped around your ideas
+                and business needs.
+            </p>
+            <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service-row">
+            <span class="service-number">04</span>
+            <div class="service-name">
+                <h3>Website Care</h3>
+                <span>Maintenance · Support</span>
+            </div>
+            <p>
+                Updates and ongoing support to keep your digital presence
+                looking good and running smoothly.
+            </p>
+            <span class="service-arrow">↗</span>
+        </article>
+
+    </div>
+
+    <div class="services-footer">
+        <span>THOUGHTFUL BY DESIGN.</span>
+        <span>BUILT FOR WHAT'S NEXT. ↗</span>
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     OUR APPROACH
+===================================== -->
+
+<section class="approach-section" id="process">
+
+    <div class="approach-top">
+        <span class="eyebrow">THE CREATIVE PROCESS / 03</span>
+        <span class="section-side-note">A CLEAR PATH FORWARD</span>
+    </div>
+
+    <div class="approach-heading">
+        <h2>
+            From first thought<br>
+            to <em>final detail.</em>
+        </h2>
+
+        <p>
+            A considered process keeps every project moving in the
+            right direction, from the first conversation to launch.
+        </p>
+    </div>
+
+    <div class="process-timeline">
+
+        <article class="process-step">
+            <span class="process-count">01</span>
+            <span class="process-symbol">✳</span>
+            <h3>Discover</h3>
+            <p>
+                We get to know your brand, goals and what you want
+                your website to achieve.
+            </p>
+        </article>
+
+        <article class="process-step">
+            <span class="process-count">02</span>
+            <span class="process-symbol">◇</span>
+            <h3>Design</h3>
+            <p>
+                We shape the visual direction and create an experience
+                that feels right for your brand.
+            </p>
+        </article>
+
+        <article class="process-step">
+            <span class="process-count">03</span>
+            <span class="process-symbol">⌘</span>
+            <h3>Develop</h3>
+            <p>
+                We bring the design to life with responsive layouts
+                and purposeful functionality.
+            </p>
+        </article>
+
+        <article class="process-step">
+            <span class="process-count">04</span>
+            <span class="process-symbol">↗</span>
+            <h3>Launch</h3>
+            <p>
+                After testing and final refinements, your website
+                is ready to meet the world.
+            </p>
+        </article>
+
+    </div>
+
+    <div class="approach-bottom">
+        <span>ONE PROJECT. FOUR THOUGHTFUL STAGES.</span>
+        <span>LET'S MAKE IT HAPPEN. ↗</span>
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     PACKAGES
+===================================== -->
+
+<section class="pricing-section" id="pricing">
+
+    <div class="pricing-container">
+
+        <!-- SECTION INTRO -->
+
+        <div class="pricing-header">
+            <div class="pricing-heading">
+                <span class="eyebrow">04 / INVEST IN YOUR DIGITAL PRESENCE</span>
+
+                <h2>
+                    The right place<br>
+                    <em>to begin.</em>
+                </h2>
             </div>
 
-          </article>
-        
-          <article class="project-card">
-  <img src="webverse/stripys-cafe-preview.png" alt="Stripy's Cafe website preview">
-
-  <div class="project-info">
-    <p class="project-category">WEB DESIGN & DEVELOPMENT</p>
-  
-    <h3>Stripy's Cafe</h3>
-
-    <p>
-      A stylish café website featuring an interactive menu,
-      photo gallery, customer reviews and contact information.
-    </p>
-
-    <a href="https://stripycafe.netlify.app/" target="_blank" rel="noopener noreferrer">
-  View Project
-</a>
-  </div>
-</article>
-
-          <article class="project-card">
-            <img src="webverse/thenailatelier.png" alt=" Nail salon Website Concept">
-
-            <div class="project-info">
-              <p class="project-category">WEB DEVELOPMENT</p>
-              <H3>The Nail Atelier</H3>
-              <p>A Professional website concept showcasing Nail servives</p>
-              <a href="https:/thenailatelier.netlify.app" target="_blank">View Project</a>
-            </div>
-
-          </article>
-        
+            <p class="pricing-intro">
+                Thoughtfully designed websites for businesses,
+                brands and ideas ready to take their place online.
+                Choose a starting point and we'll shape the details together.
+            </p>
         </div>
 
-      </section>
+
+        <!-- PACKAGE CARDS -->
+
+        <div class="pricing-grid">
+
+            <!-- STARTER PACKAGE -->
+
+            <article class="pricing-card starter-card">
+
+                <div class="card-top">
+                    <span class="package-label">01 / THE ESSENTIAL</span>
+                    <span class="package-number">01</span>
+                </div>
+
+                <div class="card-heading">
+                    <h3>Starter<br><em>Website.</em></h3>
+
+                    <p class="package-description">
+                        A polished first impression for those ready
+                        to establish their presence online.
+                    </p>
+                </div>
+
+                <div class="package-price">
+                    <span>STARTING FROM</span>
+                    <strong>R750</strong>
+                </div>
+
+                <div class="package-divider"></div>
+
+                <div class="features-heading">
+                    <span>WHAT'S INCLUDED</span>
+                </div>
+
+                <ul class="package-features">
+                    <li>Single-page website</li>
+                    <li>Custom colours and typography</li>
+                    <li>Business introduction and about section</li>
+                    <li>Products or services overview</li>
+                    <li>Contact and enquiry section</li>
+                    <li>Functional enquiry form</li>
+                    <li>WhatsApp and social links</li>
+                    <li>Mobile-responsive design</li>
+                    <li>Basic SEO setup</li>
+                    <li>Website testing</li>
+                </ul>
+
+                <div class="ideal-for">
+                    <span>BEST SUITED TO</span>
+                    <p>Freelancers, start-ups and small businesses.</p>
+                </div>
+
+                <button
+                    type="button"
+                    class="package-button open-form-btn"
+                    data-package="Starter Website">
+                    <span>Choose Starter</span>
+                    <span class="button-arrow">↗</span>
+                </button>
+
+            </article>
 
 
+            <!-- BUSINESS PACKAGE -->
+
+            <article class="pricing-card featured-package">
+
+                <div class="featured-label">
+                    <span>THE SIGNATURE PACKAGE</span>
+                </div>
+
+                <div class="card-top">
+                    <span class="package-label">02 / THE COMPLETE PRESENCE</span>
+                    <span class="package-number">02</span>
+                </div>
+
+                <div class="card-heading">
+                    <h3>Business<br><em>Website.</em></h3>
+
+                    <p class="package-description">
+                        A complete digital home designed to showcase
+                        your brand, build trust and connect with customers.
+                    </p>
+                </div>
+
+                <div class="package-price">
+                    <span>STARTING FROM</span>
+                    <strong>R3,000</strong>
+                </div>
+
+                <div class="package-divider"></div>
+
+                <div class="features-heading">
+                    <span>WHAT'S INCLUDED</span>
+                </div>
+
+                <ul class="package-features">
+                    <li>3–4 professionally designed pages</li>
+                    <li>Custom design tailored to your brand</li>
+                    <li>Home and About pages</li>
+                    <li>Services or Products page</li>
+                    <li>Contact page</li>
+                    <li>Gallery or portfolio where required</li>
+                    <li>Functional enquiry form</li>
+                    <li>WhatsApp and social integration</li>
+                    <li>Mobile-responsive layouts</li>
+                    <li>Basic SEO setup</li>
+                    <li>Website testing and launch assistance</li>
+                    <li>2 rounds of design revisions</li>
+                </ul>
+
+                <div class="ideal-for">
+                    <span>BEST SUITED TO</span>
+                    <p>Growing businesses, restaurants, salons and retailers.</p>
+                </div>
+
+                <button
+                    type="button"
+                    class="package-button open-form-btn"
+                    data-package="Business Website">
+                    <span>Choose Business</span>
+                    <span class="button-arrow">↗</span>
+                </button>
+
+            </article>
 
 
-<section id="faq" class="faq">
-  <p class="eyebrow">HAVE QUESTIONS?</p>
-  <h2>Frequently Asked Questions</h2>
-  <p class="faq-intro">
-    Here are some answers to common questions about working with Web-Verse Studio.
-  </p>
+            <!-- CUSTOM PACKAGE -->
 
-  <div class="faq-list">
+            <article class="pricing-card custom-card">
 
-    <div class="faq-item">
-      <h3>How do I get started?</h3>
-      <p>Simply contact us with your website idea and project requirements. We'll discuss your goals and recommend the best approach.</p>
+                <div class="card-top">
+                    <span class="package-label">03 / THE BESPOKE</span>
+                    <span class="package-number">03</span>
+                </div>
+
+                <div class="card-heading">
+                    <h3>Custom<br><em>Website.</em></h3>
+
+                    <p class="package-description">
+                        Made around your vision. For projects that
+                        need something beyond a standard website.
+                    </p>
+                </div>
+
+                <div class="package-price">
+                    <span>STARTING FROM</span>
+                    <strong>R5,000</strong>
+                </div>
+
+                <div class="package-divider"></div>
+
+                <div class="features-heading">
+                    <span>WHAT'S POSSIBLE</span>
+                </div>
+
+                <ul class="package-features">
+                    <li>Initial project consultation</li>
+                    <li>Custom website structure</li>
+                    <li>Unique visual direction</li>
+                    <li>Custom-coded functionality</li>
+                    <li>Additional pages as required</li>
+                    <li>Interactive website elements</li>
+                    <li>Custom forms and enquiry systems</li>
+                    <li>Suitable third-party integrations</li>
+                    <li>Database functionality where required</li>
+                    <li>Mobile-responsive design</li>
+                    <li>Testing and launch assistance</li>
+                    <li>Project-specific revisions</li>
+                </ul>
+
+                <div class="ideal-for">
+                    <span>BEST SUITED TO</span>
+                    <p>Entrepreneurs, organisations and specialised projects.</p>
+                </div>
+
+                <button
+                    type="button"
+                    class="package-button open-form-btn"
+                    data-package="Custom Website">
+                    <span>Discuss Your Project</span>
+                    <span class="button-arrow">↗</span>
+                </button>
+
+            </article>
+
+        </div>
+
+
+        <!-- SECTION FOOTNOTE -->
+
+        <div class="pricing-note">
+            <span class="note-symbol">✳</span>
+
+            <p>
+                <strong>Have something different in mind?</strong>
+                Every project has its own requirements. Custom quotes are
+                available, while domain registration, hosting, maintenance
+                and additional functionality can be discussed separately.
+            </p>
+        </div>
+
     </div>
 
-    <div class="faq-item">
-      <h3>How much does a website cost?</h3>
-      <p>Website costs depend on the type, complexity and features required. We offer package options as well as customised quotes.</p>
+</section>
+
+<!-- =====================================
+     FEATURED WORK
+===================================== -->
+<!--
+<section class="work-section" id="work">
+
+    <div class="work-heading">
+        <div>
+            <span class="eyebrow">SELECTED WORK / 05</span>
+            <h2>
+                Made to be<br>
+                <em>experienced.</em>
+            </h2>
+        </div>
+
+        <p>
+            A look at the digital experiences we've been creating.
+            Each project is an opportunity to explore a different
+            visual direction.
+        </p>
     </div>
 
-    <div class="faq-item">
-      <h3>What are your payment terms?</h3>
-      <p>
-        We require a 50% deposit before work begins,
-        with the remaining 50% payable upon completion
-        of the agreed website project.
-      </p>
+    <article class="featured-project">
+
+        <div class="project-visual">
+            <div class="project-image-frame">
+                <img src="webverse/stripys-cafe-preview.png"
+                    alt="Stripy's Cafe website preview">
+            </div>
+
+            <span class="project-visual-label">WEB-VERSE STUDIO / PROJECT 001</span>
+        </div>
+
+        <div class="project-details">
+
+            <span class="project-category">WEB DESIGN & DEVELOPMENT</span>
+
+            <h3>Stripy's<br><em>Cafe.</em></h3>
+
+            <p>
+                A stylish café website concept featuring an interactive
+                menu, photo gallery, customer reviews and contact
+                information — designed to bring the café experience
+                online.
+            </p>
+
+            <div class="project-meta">
+                <div>
+                    <span>DISCIPLINE</span>
+                    <strong>Website Design & Development</strong>
+                </div>
+                <div>
+                    <span>PROJECT TYPE</span>
+                    <strong>Portfolio Concept</strong>
+                </div>
+            </div>
+
+            <a href="https://stripycafe.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link">
+                Explore Project <span>↗</span>
+            </a>
+
+        </div>
+
+    </article>
+
+    <div class="work-footer">
+        <span>MORE CREATIVE PROJECTS IN THE MAKING.</span>
+        <span>STAY CURIOUS. ↗</span>
     </div>
 
-    <div class="faq-item">
-      <h3>Do I need to provide my own domain and hosting?</h3>
-      <p>
-        Clients may provide their own domain and hosting,
-        or request assistance with setting them up.
-        Domain registration and hosting costs are quoted
-        separately unless otherwise stated.
-      </p>
+</section>
+-->
+
+<!-- =====================================
+     FAQ
+===================================== -->
+
+<section class="faq-section" id="faq">
+
+    <div class="faq-heading">
+        <span class="eyebrow">THE LITTLE DETAILS / 06</span>
+
+        <h2>
+            Good questions.<br>
+            <em>Clear answers.</em>
+        </h2>
+
+        <p>
+            A few things you might want to know before we begin.
+        </p>
     </div>
 
-    <div class="faq-item">
-      <h3>Do you work with international clients?</h3>
-      <p>Yes! We work with clients in South Africa and internationally.</p>
+    <div class="faq-layout">
+
+        <div class="faq-side-note">
+            <span class="faq-side-number">Q&A</span>
+            <p>Still wondering about something?</p>
+            <a href="#contact">Talk to us ↗</a>
+        </div>
+
+        <div class="faq-list">
+
+            <details class="faq-item">
+                <summary>How do I get started?</summary>
+                <p>
+                    Simply send us an enquiry with your website idea
+                    and project requirements. We'll discuss your goals
+                    and recommend the best approach.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>How much does a website cost?</summary>
+                <p>
+                    Costs depend on the type, complexity and features
+                    required. We offer package options as well as
+                    customised quotes.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>What are your payment terms?</summary>
+                <p>
+                    We require a 50% deposit before work begins,
+                    with the remaining 50% payable upon completion
+                    of the agreed website project.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Do I need my own domain and hosting?</summary>
+                <p>
+                    Clients may provide their own domain and hosting,
+                    or request assistance with setting them up.
+                    Domain registration and hosting costs are quoted
+                    separately unless otherwise stated.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Do you work with international clients?</summary>
+                <p>
+                    Yes. We welcome enquiries from clients in
+                    South Africa and internationally.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Will my website work on mobile devices?</summary>
+                <p>
+                    Yes. We build responsive websites designed to
+                    adapt to different screen sizes, including phones,
+                    tablets and desktops.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Do you offer website maintenance?</summary>
+                <p>
+                    Yes. We offer both one-time website updates and
+                    ongoing maintenance services, depending on
+                    your needs.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I request changes to my website?</summary>
+                <p>
+                    Yes. Revisions can be discussed and agreed upon
+                    during the project planning process. Package
+                    revision allowances are outlined in the package
+                    details.
+                </p>
+            </details>
+
+        </div>
     </div>
 
-    <div class="faq-item">
-      <h3>Will my website work on mobile devices?</h3>
-      <p>Yes. We aim to create responsive websites that adapt to different screen sizes, including phones, tablets and desktops.</p>
-    </div>
-
-    <div class="faq-item">
-      <h3>Do you offer website maintenance?</h3>
-      <p>Yes. We offer both one-time website updates and ongoing maintenance services, depending on your needs.</p>
-    </div>
-
-    <div class="faq-item">
-      <h3>Can I request changes to my website?</h3>
-      <p>Yes. Revisions can be discussed and agreed upon during the project planning process.</p>
-    </div>
-
-  </div>
 </section>
 
 
-      <!----------------------Contact Section--------------------------->
-    
-<section id="contact" class="contact">
-  <p class="eyebrow">GET IN TOUCH</p>
+<!-- =====================================
+     CONTACT
+===================================== -->
 
-  <h2>Let's Create Something Great Together</h2>
+<section class="contact-section" id="contact">
 
-  <center>
-  <p class="contact-intro">
-    Have a project in mind? We'd love to hear about it.
-    Whether you're a business, entrepreneur or individual,
-    let's discuss how we can bring your ideas to life.
-  </p>
-
-  <div class="contact-container">
-
-    <div class="contact-info">
-      <h3>Let's Talk About Your Project</h3>
-
-      <p>
-        Get in touch with us through email or WhatsApp.
-        We welcome enquiries from South Africa and beyond.
-      </p>
-
-      <div class="contact-detail">
-        <h4>Email</h4>
-        <p>stuidiowebverse@gmail.com</p>
-      </div>
-
-      <div class="contact-detail">
-        <h4>WhatsApp</h4>
-        <p>+27 74 948 4794</p>
-      </div>
-
-      <div class="contact-detail">
-        <h4>Location</h4>
-        <p>South Africa | Available internationally</p>
-      </div>
+    <div class="contact-topline">
+        <span class="eyebrow">THE NEXT CHAPTER STARTS HERE / 07</span>
+        <span class="contact-stamp">LET'S CREATE</span>
     </div>
-    </center>
-    
 
-<div class="form-overlay" id="formOverlay">
-  <div class="form-popup">
+    <div class="contact-heading">
+        <h2>
+            Have an idea?<br>
+            <em>Let's give it a place online.</em>
+        </h2>
 
-    <button type="button" class="close-form" id="closeForm">
-      &times;
-    </button>
+        <p>
+            Whether you're building a brand, growing a business or
+            starting something new, we'd love to hear what you have
+            in mind.
+        </p>
+    </div>
 
-    <h3>Tell Us About Your Project</h3>
+    <div class="contact-grid">
 
-      
-    
+        <div class="contact-message">
+            <span class="contact-small-label">A GOOD PROJECT STARTS WITH A CONVERSATION.</span>
 
-<form class="contact-form" action="https://formspree.io/f/xwloqdkw" method="POST">
+            <h3>Let's talk<br>about what's possible.</h3>
 
-  <label for="name">Full Name</label>
-  <input type="text" id="name" name="name"
-    placeholder="Enter your full name" required>
+            <p>
+                Tell us a little about your project and we'll
+                get back to you to discuss the next steps.
+            </p>
 
-  <label for="email">Email Address</label>
-  <input type="email" id="email" name="email"
-    placeholder="Enter your email address" required>
+            <a href="mailto:stuidiowebverse@gmail.com" class="contact-email">
+                stuidiowebverse@gmail.com <span>↗</span>
+            </a>
+        </div>
 
-  <label for="project">Selected Package</label>
-  <select id="project" name="project" required>
-    <option value="">Select a package</option>
-    <option value="Starter Website">Starter Website – R750</option>
-    <option value="Business Website">Business Website – R3000</option>
-    <option value="Custom Website">Custom Website – From R5000</option>
-  </select>
+        <div class="contact-details-panel">
 
-  <label for="message">Tell Us About Your Website</label>
-  <textarea id="message" name="message" rows="4"
-    placeholder="Briefly describe the website you need..."
-    required></textarea>
+            <div class="contact-detail">
+                <span>01 / EMAIL</span>
+                <a href="mailto:stuidiowebverse@gmail.com">
+                    stuidiowebverse@gmail.com
+                </a>
+            </div>
 
-  <button type="submit">Send Enquiry</button>
+            <div class="contact-detail">
+                <span>02 / WHATSAPP</span>
+                <a href="https://wa.me/27749484794"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    +27 74 948 4794 ↗
+                </a>
+            </div>
 
-</form>
+            <div class="contact-detail">
+                <span>03 / LOCATION</span>
+                <p>South Africa · Available internationally</p>
+            </div>
+
+            <button type="button" class="contact-cta open-form-btn"
+                id="openForm" data-package="">
+                Start a Project <span>↗</span>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
 
 
-  </div>
+</main>
+
+
+<!-- =====================================
+     PROJECT ENQUIRY POPUP
+===================================== -->
+
+<div class="form-overlay" id="formOverlay" aria-hidden="true">
+
+    <div class="form-popup" role="dialog"
+        aria-modal="true" aria-labelledby="formTitle">
+
+        <button type="button" class="close-form"
+            id="closeForm" aria-label="Close form">
+            &times;
+        </button>
+
+        <span class="eyebrow">LET'S GET STARTED</span>
+
+        <h3 id="formTitle">Tell us about your project.</h3>
+
+        <p class="form-intro">
+            Share a few details and we'll be in touch.
+        </p>
+
+        <form class="contact-form"
+            action="https://formspree.io/f/xwloqdkw"
+            method="POST">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                placeholder="Your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                placeholder="Your email address" required>
+
+            <label for="project">Selected Package</label>
+            <select id="project" name="project" required>
+                <option value="">Select a package</option>
+                <option value="Starter Website">Starter Website — R750</option>
+                <option value="Business Website">Business Website — R3,000</option>
+                <option value="Custom Website">Custom Website — From R5,000</option>
+            </select>
+
+            <label for="message">Tell Us About Your Website</label>
+            <textarea id="message" name="message" rows="4"
+                placeholder="Briefly describe the website you need..."
+                required></textarea>
+
+            <button type="submit">Send Enquiry <span>↗</span></button>
+
+        </form>
+
+    </div>
 </div>
 
 <p class="form-success" id="formSuccess" hidden>
-        Thank you for choosing Web-Verse Studio!
-        Your enquiry has been received.
-        We'll be in touch soon.
-      </p>
-
-  </div>
-</section>
-
-    </main>
-
-    <!-----------------------Footer----------------------------->
-    
-<footer class="footer">
-
-  <div class="footer-content">
-    <div class="first-block">
-    <div class="footer-brand">
-      <h3>WEB-VERSE STUDIO</h3>
-      <p>Creative websites. Thoughtful design. Digital possibilities.</p>
-    </div>
-
-    <div class="footer-contact">
-      <h4>Get in Touch</h4>
-
-      <p>
-  <a href="mailto:stuidiowebverse@gmail.com">stuidiowebverse@gmail.com</a>
+    Thank you for choosing Web-Verse Studio! Your enquiry has been received.
+    We'll be in touch soon.
 </p>
 
-      <p>
-        <a href="https://wa.me/27749484794" target="_blank">
-          WhatsApp Us
-        </a>
-      </p>
 
-      <p>Serving clients in South Africa and internationally.</p>
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <a href="#home" class="footer-logo">WEB-VERSE<span>.</span></a>
+
+            <p>
+                Creative websites.<br>
+                Thoughtful design.<br>
+                Digital possibilities.
+            </p>
+
+            <span class="footer-location">SOUTH AFRICA & BEYOND</span>
+        </div>
+
+        <div class="footer-column">
+            <span class="footer-heading">EXPLORE</span>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#process">Our Approach</a>
+            <a href="#work">Our Work</a>
+            <a href="terms.html">Terms & Conditions</a>
+            <a href="privacy.html">Privacy Policy</a>
+        </div>
+
+        <div class="footer-column">
+            <span class="footer-heading">INFORMATION</span>
+            <a href="#pricing">Packages</a>
+            <a href="#faq">FAQs</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-column footer-connect">
+            <span class="footer-heading">LET'S CONNECT</span>
+            <a href="mailto:stuidiowebverse@gmail.com">
+                Email Us ↗
+            </a>
+            <a href="https://wa.me/27749484794"
+                target="_blank" rel="noopener noreferrer">
+                WhatsApp ↗
+            </a>
+        </div>
+
     </div>
+
+    <div class="footer-watermark">WEB-VERSE</div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Web-Verse Studio. All rights reserved.</p>
+        <a href="#home">BACK TO TOP ↑</a>
+        <span>DESIGNED WITH INTENTION.</span>
     </div>
-    <div class="footer-links">
-      <h4>Quick Links</h4>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#process">Our Process</a>
-      <a href="#pricing">Packages</a>
-      <a href="#contact">Contact</a>
-    </div>
-
-  
-
-  </div>
-
-  <div class="footer-bottom">
-    <p>&copy; 2026 Web-Verse Studio. All rights reserved.</p>
-  </div>
 
 </footer>
 
-    <script src="script.js"></script>
-  </body>
+
+<script src="script.js"></script>
+
+</body>
 </html>
