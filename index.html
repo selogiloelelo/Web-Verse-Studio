@@ -1,93 +1,101 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#57334F">
 
+    <title>Web-Verse Studio | Creative Web Design & Development</title>
     <meta name="description" content="Web-Verse Studio creates creative, responsive and user-friendly websites for businesses and individuals in South Africa and beyond.">
     <link rel="canonical" href="https://webversestudio.netlify.app/">
+    <meta name="author" content="Web-Verse Studio">
+    <meta name="robots" content="index, follow">
 
     <meta property="og:title" content="Web-Verse Studio | Web Design & Development">
     <meta property="og:description" content="Creative websites. Thoughtful design. Digital possibilities.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://webversestudio.netlify.app/">
     <meta property="og:image" content="https://placehold.co/1200x630/57334F/F7F3F0?text=WEB-VERSE+STUDIO">
-    <meta property="og:url" content="https://webversestudio.netlify.app">
-
-    <meta name="author" content="Web-Verse Studio">
-    <meta name="robots" content="index, follow">
-
-    <title>Web-Verse Studio | Creative Web Design & Development</title>
+    <meta property="og:image:alt" content="Web-Verse Studio logo on an aubergine background">
+    <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="style.css">
+    <!-- Must load AFTER style.css: contrast, focus, touch-target and form fixes -->
+    <link rel="stylesheet" href="accessibility.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Web-Verse Studio",
+      "url": "https://webversestudio.netlify.app/",
+      "description": "Creative web design and development for businesses and individuals in South Africa and beyond.",
+      "email": "stuidiowebverse@gmail.com",
+      "telephone": "+27749484794",
+      "areaServed": ["South Africa", "Worldwide"]
+    }
+    </script>
 </head>
 
 <body>
 
+<a class="skip-link" href="#main">Skip to main content</a>
+
 <!-- NAVIGATION -->
-
 <header class="site-header">
-    <nav class="navbar">
-        <a href="#home" class="logo">WEB-VERSE <span>STUDIO</span></a>
+    <nav class="navbar" aria-label="Main">
+        <a href="#home" class="logo" aria-label="Web-Verse Studio, home">WEB-VERSE <span aria-hidden="true">STUDIO</span></a>
 
-        <button class="menu-toggle"
+        <button type="button" class="menu-toggle"
             aria-label="Open navigation menu"
-            aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
+            aria-expanded="false"
+            aria-controls="navLinks">
+            <span></span><span></span><span></span>
         </button>
 
-        <ul class="nav_links">
+        <ul class="nav_links" id="navLinks">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#process">Our Approach</a></li>
             <li><a href="#pricing">Packages</a></li>
-            <li><a href="#work">Our Work</a></li>
+            <li><a href="#faq">FAQ</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
 
-        <a href="#contact" class="nav-button">Let's Talk <span>↗</span></a>
+        <!-- ONE CLEAR ACTION: Start a project -->
+        <button type="button" class="nav-button open-form-btn" data-package="">
+            Start a project <span aria-hidden="true">↗</span>
+        </button>
     </nav>
 </header>
 
 
-<main>
+<main id="main" tabindex="-1">
 
-<!-- =====================================
-     HERO
-===================================== -->
-
-<section class="hero" id="home">
+<!-- HERO -->
+<section class="hero" id="home" aria-labelledby="hero-title">
 
     <div class="hero-watermark" aria-hidden="true">WEB-VERSE</div>
 
-    <div class="hero-sphere-scene">
+    <button type="button" class="motion-toggle" id="motionToggle">Pause animation</button>
 
+    <!-- Decorative scene: hidden from screen readers -->
+    <div class="hero-sphere-scene" aria-hidden="true">
         <div class="sphere-caption">
             <span class="caption-line"></span>
             <span>DESIGN IN MOTION</span>
             <span class="caption-line"></span>
         </div>
-
         <div class="sphere-index">01 / DIGITAL EXPERIENCE</div>
         <div class="sphere-orbit-label">CREATIVE TECHNOLOGY</div>
-
         <div class="orbital-ring ring-one"></div>
         <div class="orbital-ring ring-two"></div>
-
         <div class="connection-line line-one"></div>
         <div class="connection-line line-two"></div>
-
-        <div class="sphere">
-            <div class="sphere-shine"></div>
-        </div>
-
-        <div class="orbit" id="orbit">
-            <div class="orbit-text" id="orbitText"></div>
-        </div>
+        <div class="sphere"><div class="sphere-shine"></div></div>
+        <div class="orbit" id="orbit"><div class="orbit-text" id="orbitText"></div></div>
 
         <div class="floating-card card-design">
             <span class="card-number">01</span>
@@ -106,13 +114,12 @@
             </div>
             <span class="card-symbol">↗</span>
         </div>
-
     </div>
 
     <div class="hero-content">
         <p class="eyebrow">WELCOME TO WEB-VERSE STUDIO</p>
 
-        <h1>
+        <h1 id="hero-title">
             We create digital experiences
             <span>that make an impact.</span>
         </h1>
@@ -123,12 +130,13 @@
         </p>
 
         <div class="hero-actions">
-            <a href="#pricing" class="primary-button">Explore our packages <span>↗</span></a>
-            <a href="#work" class="text-link">Discover our work <span>↗</span></a>
+            <button type="button" class="primary-button open-form-btn" data-package="">
+                Start your project <span aria-hidden="true">↗</span>
+            </button>
         </div>
     </div>
 
-    <div class="hero-scroll">
+    <div class="hero-scroll" aria-hidden="true">
         <span>SCROLL TO EXPLORE</span>
         <div class="scroll-line"></div>
     </div>
@@ -136,28 +144,23 @@
 </section>
 
 
-<!-- =====================================
-     ABOUT / PHILOSOPHY
-===================================== -->
-
-<section class="philosophy-section" id="about">
+<!-- ABOUT -->
+<section class="philosophy-section" id="about" aria-labelledby="about-title">
 
     <div class="philosophy-top">
-        <span class="eyebrow">A LITTLE ABOUT US / 01</span>
-        <span class="philosophy-mark">W—V.</span>
+        <span class="eyebrow">A LITTLE ABOUT US</span>
+        <span class="philosophy-mark" aria-hidden="true">W—V.</span>
     </div>
 
     <div class="philosophy-content">
-
         <p class="philosophy-kicker">MORE THAN AN ONLINE PRESENCE</p>
 
-        <h2>
+        <h2 id="about-title">
             Not just websites.<br>
             <em>Experiences that stay.</em>
         </h2>
 
         <div class="philosophy-bottom">
-
             <p>
                 We believe every brand deserves a digital presence that
                 reflects its individuality. At Web-Verse Studio, we combine
@@ -168,9 +171,8 @@
             <div class="philosophy-note">
                 <span>OUR BELIEF</span>
                 <strong>Good design<br>has something to say.</strong>
-                <span class="note-line"></span>
+                <span class="note-line" aria-hidden="true"></span>
             </div>
-
         </div>
     </div>
 
@@ -179,23 +181,19 @@
 </section>
 
 
-<!-- =====================================
-     SERVICES
-===================================== -->
-
-<section class="services-section" id="services">
+<!-- SERVICES -->
+<section class="services-section" id="services" aria-labelledby="services-title">
 
     <div class="services-topline">
-        <span class="eyebrow">WHAT WE CREATE / 02</span>
+        <span class="eyebrow">WHAT WE CREATE</span>
         <span class="section-side-note">OUR SERVICES — 2026</span>
     </div>
 
     <div class="section-heading">
-        <h2>
+        <h2 id="services-title">
             Ideas deserve<br>
             <em>beautiful execution.</em>
         </h2>
-
         <p>
             From the first visual concept to the final line of code,
             we create digital experiences with purpose.
@@ -205,84 +203,68 @@
     <div class="service-list">
 
         <article class="service-row">
-            <span class="service-number">01</span>
+            <span class="service-number" aria-hidden="true">01</span>
             <div class="service-name">
                 <h3>Website Design</h3>
                 <span>Visual identity · User experience</span>
             </div>
-            <p>
-                Distinctive, thoughtful designs that bring your brand's
-                personality to life.
-            </p>
-            <span class="service-arrow">↗</span>
+            <p>Distinctive, thoughtful designs that bring your brand's personality to life.</p>
+            <span class="service-arrow" aria-hidden="true">↗</span>
         </article>
 
         <article class="service-row">
-            <span class="service-number">02</span>
+            <span class="service-number" aria-hidden="true">02</span>
             <div class="service-name">
                 <h3>Website Development</h3>
                 <span>Structure · Functionality</span>
             </div>
-            <p>
-                Responsive websites built to look beautiful and work
-                seamlessly across devices.
-            </p>
-            <span class="service-arrow">↗</span>
+            <p>Responsive websites built to look beautiful and work seamlessly across devices.</p>
+            <span class="service-arrow" aria-hidden="true">↗</span>
         </article>
 
         <article class="service-row">
-            <span class="service-number">03</span>
+            <span class="service-number" aria-hidden="true">03</span>
             <div class="service-name">
                 <h3>Custom Websites</h3>
                 <span>Tailored · Made for you</span>
             </div>
-            <p>
-                Custom-coded digital solutions shaped around your ideas
-                and business needs.
-            </p>
-            <span class="service-arrow">↗</span>
+            <p>Custom-coded digital solutions shaped around your ideas and business needs.</p>
+            <span class="service-arrow" aria-hidden="true">↗</span>
         </article>
 
         <article class="service-row">
-            <span class="service-number">04</span>
+            <span class="service-number" aria-hidden="true">04</span>
             <div class="service-name">
                 <h3>Website Care</h3>
                 <span>Maintenance · Support</span>
             </div>
-            <p>
-                Updates and ongoing support to keep your digital presence
-                looking good and running smoothly.
-            </p>
-            <span class="service-arrow">↗</span>
+            <p>Updates and ongoing support to keep your digital presence looking good and running smoothly.</p>
+            <span class="service-arrow" aria-hidden="true">↗</span>
         </article>
 
     </div>
 
     <div class="services-footer">
         <span>THOUGHTFUL BY DESIGN.</span>
-        <span>BUILT FOR WHAT'S NEXT. ↗</span>
+        <span>BUILT FOR WHAT'S NEXT.</span>
     </div>
 
 </section>
 
 
-<!-- =====================================
-     OUR APPROACH
-===================================== -->
-
-<section class="approach-section" id="process">
+<!-- OUR APPROACH -->
+<section class="approach-section" id="process" aria-labelledby="process-title">
 
     <div class="approach-top">
-        <span class="eyebrow">THE CREATIVE PROCESS / 03</span>
+        <span class="eyebrow">THE CREATIVE PROCESS</span>
         <span class="section-side-note">A CLEAR PATH FORWARD</span>
     </div>
 
     <div class="approach-heading">
-        <h2>
+        <h2 id="process-title">
             From first thought<br>
             to <em>final detail.</em>
         </h2>
-
         <p>
             A considered process keeps every project moving in the
             right direction, from the first conversation to launch.
@@ -292,70 +274,52 @@
     <div class="process-timeline">
 
         <article class="process-step">
-            <span class="process-count">01</span>
-            <span class="process-symbol">✳</span>
-            <h3>Discover</h3>
-            <p>
-                We get to know your brand, goals and what you want
-                your website to achieve.
-            </p>
+            <span class="process-count" aria-hidden="true">01</span>
+            <span class="process-symbol" aria-hidden="true">✳</span>
+            <h3>Step 1: Discover</h3>
+            <p>We get to know your brand, goals and what you want your website to achieve.</p>
+                    </article>
+
+        <article class="process-step">
+            <span class="process-count" aria-hidden="true">02</span>
+            <span class="process-symbol" aria-hidden="true">◇</span>
+            <h3>Step 2: Design</h3>
+            <p>We shape the visual direction and create an experience that feels right for your brand.</p>
         </article>
 
         <article class="process-step">
-            <span class="process-count">02</span>
-            <span class="process-symbol">◇</span>
-            <h3>Design</h3>
-            <p>
-                We shape the visual direction and create an experience
-                that feels right for your brand.
-            </p>
+            <span class="process-count" aria-hidden="true">03</span>
+            <span class="process-symbol" aria-hidden="true">⌘</span>
+            <h3>Step 3: Develop</h3>
+            <p>We bring the design to life with responsive layouts and purposeful functionality.</p>
         </article>
 
         <article class="process-step">
-            <span class="process-count">03</span>
-            <span class="process-symbol">⌘</span>
-            <h3>Develop</h3>
-            <p>
-                We bring the design to life with responsive layouts
-                and purposeful functionality.
-            </p>
-        </article>
-
-        <article class="process-step">
-            <span class="process-count">04</span>
-            <span class="process-symbol">↗</span>
-            <h3>Launch</h3>
-            <p>
-                After testing and final refinements, your website
-                is ready to meet the world.
-            </p>
+            <span class="process-count" aria-hidden="true">04</span>
+            <span class="process-symbol" aria-hidden="true">↗</span>
+            <h3>Step 4: Launch</h3>
+            <p>After testing and final refinements, your website is ready to meet the world.</p>
         </article>
 
     </div>
 
     <div class="approach-bottom">
         <span>ONE PROJECT. FOUR THOUGHTFUL STAGES.</span>
-        <span>LET'S MAKE IT HAPPEN. ↗</span>
+        <span>LET'S MAKE IT HAPPEN.</span>
     </div>
 
 </section>
 
 
-<!-- =====================================
-     PACKAGES
-===================================== -->
-
-<section class="pricing-section" id="pricing">
+<!-- PACKAGES -->
+<section class="pricing-section" id="pricing" aria-labelledby="pricing-title">
 
     <div class="pricing-container">
 
-        <!-- SECTION INTRO -->
-
         <div class="pricing-header">
             <div class="pricing-heading">
-                <span class="eyebrow">04 / INVEST IN YOUR DIGITAL PRESENCE</span>
-
-                <h2>
+                <span class="eyebrow">INVEST IN YOUR DIGITAL PRESENCE</span>
+                <h2 id="pricing-title">
                     The right place<br>
                     <em>to begin.</em>
                 </h2>
@@ -368,23 +332,17 @@
             </p>
         </div>
 
-
-        <!-- PACKAGE CARDS -->
-
         <div class="pricing-grid">
 
-            <!-- STARTER PACKAGE -->
-
-            <article class="pricing-card starter-card">
-
+            <!-- STARTER -->
+            <article class="pricing-card starter-card" aria-labelledby="pkg-starter">
                 <div class="card-top">
-                    <span class="package-label">01 / THE ESSENTIAL</span>
-                    <span class="package-number">01</span>
+                    <span class="package-label">THE ESSENTIAL</span>
+                    <span class="package-number" aria-hidden="true">01</span>
                 </div>
 
                 <div class="card-heading">
-                    <h3>Starter<br><em>Website.</em></h3>
-
+                    <h3 id="pkg-starter">Starter<br><em>Website.</em></h3>
                     <p class="package-description">
                         A polished first impression for those ready
                         to establish their presence online.
@@ -396,11 +354,9 @@
                     <strong>R750</strong>
                 </div>
 
-                <div class="package-divider"></div>
+                <div class="package-divider" aria-hidden="true"></div>
 
-                <div class="features-heading">
-                    <span>WHAT'S INCLUDED</span>
-                </div>
+                <div class="features-heading"><span>WHAT'S INCLUDED</span></div>
 
                 <ul class="package-features">
                     <li>Single-page website</li>
@@ -420,33 +376,24 @@
                     <p>Freelancers, start-ups and small businesses.</p>
                 </div>
 
-                <button
-                    type="button"
-                    class="package-button open-form-btn"
-                    data-package="Starter Website">
+                <button type="button" class="package-button open-form-btn" data-package="Starter Website">
                     <span>Choose Starter</span>
-                    <span class="button-arrow">↗</span>
+                    <span class="button-arrow" aria-hidden="true">↗</span>
                 </button>
-
             </article>
 
 
-            <!-- BUSINESS PACKAGE -->
-
-            <article class="pricing-card featured-package">
-
-                <div class="featured-label">
-                    <span>THE SIGNATURE PACKAGE</span>
-                </div>
+            <!-- BUSINESS -->
+            <article class="pricing-card featured-package" aria-labelledby="pkg-business">
+                <div class="featured-label"><span>THE SIGNATURE PACKAGE</span></div>
 
                 <div class="card-top">
-                    <span class="package-label">02 / THE COMPLETE PRESENCE</span>
-                    <span class="package-number">02</span>
+                    <span class="package-label">THE COMPLETE PRESENCE</span>
+                    <span class="package-number" aria-hidden="true">02</span>
                 </div>
 
                 <div class="card-heading">
-                    <h3>Business<br><em>Website.</em></h3>
-
+                    <h3 id="pkg-business">Business<br><em>Website.</em></h3>
                     <p class="package-description">
                         A complete digital home designed to showcase
                         your brand, build trust and connect with customers.
@@ -458,11 +405,9 @@
                     <strong>R3,000</strong>
                 </div>
 
-                <div class="package-divider"></div>
+                <div class="package-divider" aria-hidden="true"></div>
 
-                <div class="features-heading">
-                    <span>WHAT'S INCLUDED</span>
-                </div>
+                <div class="features-heading"><span>WHAT'S INCLUDED</span></div>
 
                 <ul class="package-features">
                     <li>3–4 professionally designed pages</li>
@@ -484,29 +429,22 @@
                     <p>Growing businesses, restaurants, salons and retailers.</p>
                 </div>
 
-                <button
-                    type="button"
-                    class="package-button open-form-btn"
-                    data-package="Business Website">
+                <button type="button" class="package-button open-form-btn" data-package="Business Website">
                     <span>Choose Business</span>
-                    <span class="button-arrow">↗</span>
+                    <span class="button-arrow" aria-hidden="true">↗</span>
                 </button>
-
             </article>
 
 
-            <!-- CUSTOM PACKAGE -->
-
-            <article class="pricing-card custom-card">
-
+            <!-- CUSTOM -->
+            <article class="pricing-card custom-card" aria-labelledby="pkg-custom">
                 <div class="card-top">
-                    <span class="package-label">03 / THE BESPOKE</span>
-                    <span class="package-number">03</span>
+                    <span class="package-label">THE BESPOKE</span>
+                    <span class="package-number" aria-hidden="true">03</span>
                 </div>
 
                 <div class="card-heading">
-                    <h3>Custom<br><em>Website.</em></h3>
-
+                    <h3 id="pkg-custom">Custom<br><em>Website.</em></h3>
                     <p class="package-description">
                         Made around your vision. For projects that
                         need something beyond a standard website.
@@ -518,11 +456,9 @@
                     <strong>R5,000</strong>
                 </div>
 
-                <div class="package-divider"></div>
+                <div class="package-divider" aria-hidden="true"></div>
 
-                <div class="features-heading">
-                    <span>WHAT'S POSSIBLE</span>
-                </div>
+                <div class="features-heading"><span>WHAT'S POSSIBLE</span></div>
 
                 <ul class="package-features">
                     <li>Initial project consultation</li>
@@ -544,24 +480,16 @@
                     <p>Entrepreneurs, organisations and specialised projects.</p>
                 </div>
 
-                <button
-                    type="button"
-                    class="package-button open-form-btn"
-                    data-package="Custom Website">
+                <button type="button" class="package-button open-form-btn" data-package="Custom Website">
                     <span>Discuss Your Project</span>
-                    <span class="button-arrow">↗</span>
+                    <span class="button-arrow" aria-hidden="true">↗</span>
                 </button>
-
             </article>
 
         </div>
 
-
-        <!-- SECTION FOOTNOTE -->
-
         <div class="pricing-note">
-            <span class="note-symbol">✳</span>
-
+            <span class="note-symbol" aria-hidden="true">✳</span>
             <p>
                 <strong>Have something different in mind?</strong>
                 Every project has its own requirements. Custom quotes are
@@ -574,182 +502,78 @@
 
 </section>
 
-<!-- =====================================
-     FEATURED WORK
-===================================== -->
+
+<!-- FEATURED WORK (hidden for now — when you re-enable it, also restore the
+     "Our Work" links in the nav and footer, and add #work to sitemap notes) -->
 <!--
 <section class="work-section" id="work">
-
-    <div class="work-heading">
-        <div>
-            <span class="eyebrow">SELECTED WORK / 05</span>
-            <h2>
-                Made to be<br>
-                <em>experienced.</em>
-            </h2>
-        </div>
-
-        <p>
-            A look at the digital experiences we've been creating.
-            Each project is an opportunity to explore a different
-            visual direction.
-        </p>
-    </div>
-
-    <article class="featured-project">
-
-        <div class="project-visual">
-            <div class="project-image-frame">
-                <img src="webverse/stripys-cafe-preview.png"
-                    alt="Stripy's Cafe website preview">
-            </div>
-
-            <span class="project-visual-label">WEB-VERSE STUDIO / PROJECT 001</span>
-        </div>
-
-        <div class="project-details">
-
-            <span class="project-category">WEB DESIGN & DEVELOPMENT</span>
-
-            <h3>Stripy's<br><em>Cafe.</em></h3>
-
-            <p>
-                A stylish café website concept featuring an interactive
-                menu, photo gallery, customer reviews and contact
-                information — designed to bring the café experience
-                online.
-            </p>
-
-            <div class="project-meta">
-                <div>
-                    <span>DISCIPLINE</span>
-                    <strong>Website Design & Development</strong>
-                </div>
-                <div>
-                    <span>PROJECT TYPE</span>
-                    <strong>Portfolio Concept</strong>
-                </div>
-            </div>
-
-            <a href="https://stripycafe.netlify.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link">
-                Explore Project <span>↗</span>
-            </a>
-
-        </div>
-
-    </article>
-
-    <div class="work-footer">
-        <span>MORE CREATIVE PROJECTS IN THE MAKING.</span>
-        <span>STAY CURIOUS. ↗</span>
-    </div>
-
+    ... your original Stripy's Cafe section goes here ...
+    Remember: give the <img> a meaningful alt, and keep the link text descriptive.
 </section>
 -->
 
-<!-- =====================================
-     FAQ
-===================================== -->
 
-<section class="faq-section" id="faq">
+<!-- FAQ -->
+<section class="faq-section" id="faq" aria-labelledby="faq-title">
 
     <div class="faq-heading">
-        <span class="eyebrow">THE LITTLE DETAILS / 06</span>
+        <span class="eyebrow">THE LITTLE DETAILS</span>
 
-        <h2>
+        <h2 id="faq-title">
             Good questions.<br>
             <em>Clear answers.</em>
         </h2>
 
-        <p>
-            A few things you might want to know before we begin.
-        </p>
+        <p>A few things you might want to know before we begin.</p>
     </div>
 
     <div class="faq-layout">
 
         <div class="faq-side-note">
-            <span class="faq-side-number">Q&A</span>
+            <span class="faq-side-number" aria-hidden="true">Q&amp;A</span>
             <p>Still wondering about something?</p>
-            <a href="#contact">Talk to us ↗</a>
+            <a href="#contact">Talk to us <span aria-hidden="true">↗</span></a>
         </div>
 
         <div class="faq-list">
 
             <details class="faq-item">
                 <summary>How do I get started?</summary>
-                <p>
-                    Simply send us an enquiry with your website idea
-                    and project requirements. We'll discuss your goals
-                    and recommend the best approach.
-                </p>
+                <p>Simply send us an enquiry with your website idea and project requirements. We'll discuss your goals and recommend the best approach.</p>
             </details>
 
             <details class="faq-item">
                 <summary>How much does a website cost?</summary>
-                <p>
-                    Costs depend on the type, complexity and features
-                    required. We offer package options as well as
-                    customised quotes.
-                </p>
+                <p>Costs depend on the type, complexity and features required. We offer package options as well as customised quotes.</p>
             </details>
 
             <details class="faq-item">
                 <summary>What are your payment terms?</summary>
-                <p>
-                    We require a 50% deposit before work begins,
-                    with the remaining 50% payable upon completion
-                    of the agreed website project.
-                </p>
+                <p>We require a 50% deposit before work begins, with the remaining 50% payable upon completion of the agreed website project.</p>
             </details>
 
             <details class="faq-item">
                 <summary>Do I need my own domain and hosting?</summary>
-                <p>
-                    Clients may provide their own domain and hosting,
-                    or request assistance with setting them up.
-                    Domain registration and hosting costs are quoted
-                    separately unless otherwise stated.
-                </p>
+                <p>Clients may provide their own domain and hosting, or request assistance with setting them up. Domain registration and hosting costs are quoted separately unless otherwise stated.</p>
             </details>
-
-            <details class="faq-item">
+                        <details class="faq-item">
                 <summary>Do you work with international clients?</summary>
-                <p>
-                    Yes. We welcome enquiries from clients in
-                    South Africa and internationally.
-                </p>
+                <p>Yes. We welcome enquiries from clients in South Africa and internationally.</p>
             </details>
 
             <details class="faq-item">
                 <summary>Will my website work on mobile devices?</summary>
-                <p>
-                    Yes. We build responsive websites designed to
-                    adapt to different screen sizes, including phones,
-                    tablets and desktops.
-                </p>
+                <p>Yes. We build responsive websites designed to adapt to different screen sizes, including phones, tablets and desktops.</p>
             </details>
 
             <details class="faq-item">
                 <summary>Do you offer website maintenance?</summary>
-                <p>
-                    Yes. We offer both one-time website updates and
-                    ongoing maintenance services, depending on
-                    your needs.
-                </p>
+                <p>Yes. We offer both one-time website updates and ongoing maintenance services, depending on your needs.</p>
             </details>
 
             <details class="faq-item">
                 <summary>Can I request changes to my website?</summary>
-                <p>
-                    Yes. Revisions can be discussed and agreed upon
-                    during the project planning process. Package
-                    revision allowances are outlined in the package
-                    details.
-                </p>
+                <p>Yes. Revisions can be discussed and agreed upon during the project planning process. Package revision allowances are outlined in the package details.</p>
             </details>
 
         </div>
@@ -758,23 +582,19 @@
 </section>
 
 
-<!-- =====================================
-     CONTACT
-===================================== -->
-
-<section class="contact-section" id="contact">
+<!-- CONTACT -->
+<section class="contact-section" id="contact" aria-labelledby="contact-title">
 
     <div class="contact-topline">
-        <span class="eyebrow">THE NEXT CHAPTER STARTS HERE / 07</span>
-        <span class="contact-stamp">LET'S CREATE</span>
+        <span class="eyebrow">THE NEXT CHAPTER STARTS HERE</span>
+        <span class="contact-stamp" aria-hidden="true">LET'S CREATE</span>
     </div>
 
     <div class="contact-heading">
-        <h2>
+        <h2 id="contact-title">
             Have an idea?<br>
             <em>Let's give it a place online.</em>
         </h2>
-
         <p>
             Whether you're building a brand, growing a business or
             starting something new, we'd love to hear what you have
@@ -795,37 +615,37 @@
             </p>
 
             <a href="mailto:stuidiowebverse@gmail.com" class="contact-email">
-                stuidiowebverse@gmail.com <span>↗</span>
+                stuidiowebverse@gmail.com <span aria-hidden="true">↗</span>
             </a>
         </div>
 
         <div class="contact-details-panel">
 
             <div class="contact-detail">
-                <span>01 / EMAIL</span>
-                <a href="mailto:stuidiowebverse@gmail.com">
-                    stuidiowebverse@gmail.com
+                <span>EMAIL</span>
+                <a href="mailto:stuidiowebverse@gmail.com">stuidiowebverse@gmail.com</a>
+            </div>
+
+            <div class="contact-detail">
+                <span>WHATSAPP</span>
+                <a href="https://wa.me/27749484794" target="_blank" rel="noopener noreferrer">
+                    +27 74 948 4794 <span aria-hidden="true">↗</span>
+                    <span class="sr-only">(opens in a new tab)</span>
                 </a>
             </div>
 
             <div class="contact-detail">
-                <span>02 / WHATSAPP</span>
-                <a href="https://wa.me/27749484794"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                    +27 74 948 4794 ↗
-                </a>
-            </div>
-
-            <div class="contact-detail">
-                <span>03 / LOCATION</span>
+                <span>LOCATION</span>
                 <p>South Africa · Available internationally</p>
             </div>
 
-            <button type="button" class="contact-cta open-form-btn"
-                id="openForm" data-package="">
-                Start a Project <span>↗</span>
+            <button type="button" class="contact-cta open-form-btn" id="openForm" data-package="">
+                Start a project <span aria-hidden="true">↗</span>
             </button>
+
+            <noscript>
+                <p class="noscript-note">The enquiry form needs JavaScript. Please email or WhatsApp us instead.</p>
+            </noscript>
 
         </div>
 
@@ -833,165 +653,151 @@
 
 </section>
 
-
 </main>
 
 
-<!-- =====================================
-     PROJECT ENQUIRY POPUP
-===================================== -->
-
+<!-- ENQUIRY DIALOG -->
 <div class="form-overlay" id="formOverlay" aria-hidden="true">
 
-    <div class="form-popup" role="dialog"
-        aria-modal="true" aria-labelledby="formTitle">
+    <div class="form-popup" role="dialog" aria-modal="true" aria-labelledby="formTitle" aria-describedby="formIntro">
 
-        <button type="button" class="close-form"
-            id="closeForm" aria-label="Close form">
-            &times;
+        <button type="button" class="close-form" id="closeForm" aria-label="Close enquiry form">
+            <span aria-hidden="true">&times;</span>
         </button>
 
         <span class="eyebrow">LET'S GET STARTED</span>
 
-        <h3 id="formTitle">Tell us about your project.</h3>
+        <h2 id="formTitle">Tell us about your project.</h2>
 
-        <p class="form-intro">
-            Share a few details and we'll be in touch.
+        <p class="form-intro" id="formIntro">
+            Share a few details and we'll be in touch. All fields are required.
         </p>
 
-       
-<form class="contact-form"
-      action="https://formspree.io/f/xwloqdkw"
-      method="POST">
+        <form class="contact-form" action="https://formspree.io/f/xwloqdkw" method="POST" novalidate>
 
-    <label for="name">Full Name</label>
-    <input type="text" id="name" name="name"
-        placeholder="Your name" required>
+            <p class="error-summary" id="errorSummary" role="alert" hidden></p>
 
-    <label for="email">Email Address</label>
-    <input type="email" id="email" name="email"
-        placeholder="Your email address" required>
+            <div class="field">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" placeholder="Your name"
+                    autocomplete="name" maxlength="80" required
+                    aria-describedby="name-error" data-autofocus>
+                <p class="field-error" id="name-error" hidden></p>
+            </div>
 
-    <label for="project">Selected Package</label>
-    <select id="project" name="project" required>
-        <option value="">Select a package</option>
-        <option value="Starter Website">Starter Website — R750</option>
-        <option value="Business Website">Business Website — R3,000</option>
-        <option value="Custom Website">Custom Website — From R5,000</option>
-    </select>
+            <div class="field">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com"
+                    autocomplete="email" inputmode="email" maxlength="120" required
+                    aria-describedby="email-error">
+                <p class="field-error" id="email-error" hidden></p>
+            </div>
 
-    <label for="message">Tell Us About Your Website</label>
-    <textarea id="message" name="message" rows="4"
-        placeholder="Briefly describe the website you need..."
-        required></textarea>
+            <div class="field">
+                <label for="project">Package</label>
+                <select id="project" name="project" required aria-describedby="project-error">
+                    <option value="">Select a package</option>
+                    <option value="Starter Website">Starter Website — R750</option>
+                    <option value="Business Website">Business Website — R3,000</option>
+                    <option value="Custom Website">Custom Website — From R5,000</option>
+                    <option value="Not sure yet">Not sure yet — help me choose</option>
+                </select>
+                <p class="field-error" id="project-error" hidden></p>
+            </div>
 
-    <p class="form-error" role="alert" hidden>
-        Something went wrong. Please try again.
-    </p>
+            <div class="field">
+                <label for="message">Tell us about your website</label>
+                <textarea id="message" name="message" rows="4" maxlength="1500" required
+                    placeholder="Briefly describe the website you need..."
+                    aria-describedby="message-error"></textarea>
+                <p class="field-error" id="message-error" hidden></p>
+            </div>
 
-    <button type="submit">Send Enquiry <span>↗</span></button>
+            <!-- Spam protection: honeypot (humans never see or fill this) -->
+            <div class="hp-field" aria-hidden="true">
+                <label for="website">Leave this field empty</label>
+                <input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+            <input type="hidden" name="_subject" value="New website enquiry — Web-Verse Studio">
 
-</form>
+            <p class="form-error" id="formError" role="alert" hidden></p>
+            <p class="sr-only" id="formStatus" role="status" aria-live="polite"></p>
 
-        
+            <button type="submit" id="submitBtn">Send enquiry <span aria-hidden="true">↗</span></button>
+
+        </form>
+    </div>
+</div>
+
+
+<!-- SUCCESS DIALOG (separate from the form so it stays visible after the form closes) -->
 <div class="success-overlay" id="successOverlay" hidden>
-    <div class="success-modal">
-
-        <div class="success-icon">✓</div>
-
-        <h2>Thank You!</h2>
-
-        <p>
-            Your enquiry has been submitted successfully.
-            We'll review your request and get back to you
-            as soon as possible.
+    <div class="success-modal" role="dialog" aria-modal="true" aria-labelledby="successTitle" aria-describedby="successText">
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h2 id="successTitle">Thank you!</h2>
+        <p id="successText">
+            Your enquiry has been sent. We'll review your request and get back to you as soon as possible.
         </p>
-
-        <span class="success-brand">WEB-VERSE STUDIO</span>
-
-        <button type="button" id="closeSuccess">
-            Close
-        </button>
-
+        <span class="success-brand" aria-hidden="true">WEB-VERSE STUDIO</span>
+        <button type="button" id="closeSuccess" data-autofocus>Close</button>
     </div>
 </div>
 
 
-
-    </div>
-</div>
-
-<p class="form-success" id="formSuccess" hidden>
-    Thank you for choosing Web-Verse Studio! Your enquiry has been received.
-    We'll be in touch soon.
-</p>
-
-
-<!-- =====================================
-     FOOTER
-===================================== -->
-
+<!-- FOOTER -->
 <footer class="footer">
 
     <div class="footer-main">
 
         <div class="footer-brand">
-            <a href="#home" class="footer-logo">WEB-VERSE<span>.</span></a>
-
+            <a href="#home" class="footer-logo" aria-label="Web-Verse Studio, back to top">WEB-VERSE<span aria-hidden="true">.</span></a>
             <p>
                 Creative websites.<br>
                 Thoughtful design.<br>
                 Digital possibilities.
             </p>
-
-            <span class="footer-location">SOUTH AFRICA & BEYOND</span>
+            <span class="footer-location">SOUTH AFRICA &amp; BEYOND</span>
         </div>
 
-        <div class="footer-column">
+        <nav class="footer-column" aria-label="Explore">
             <span class="footer-heading">EXPLORE</span>
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#services">Services</a>
             <a href="#process">Our Approach</a>
-            <a href="#work">Our Work</a>
-            <a href="terms.html">Terms & Conditions</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
             <a href="privacy.html">Privacy Policy</a>
-        </div>
+        </nav>
 
-        <div class="footer-column">
+        <nav class="footer-column" aria-label="Information">
             <span class="footer-heading">INFORMATION</span>
             <a href="#pricing">Packages</a>
             <a href="#faq">FAQs</a>
             <a href="#contact">Contact</a>
-        </div>
+        </nav>
 
         <div class="footer-column footer-connect">
             <span class="footer-heading">LET'S CONNECT</span>
-            <a href="mailto:stuidiowebverse@gmail.com">
-                Email Us ↗
-            </a>
-            <a href="https://wa.me/27749484794"
-                target="_blank" rel="noopener noreferrer">
-                WhatsApp ↗
+            <a href="mailto:stuidiowebverse@gmail.com">Email us <span aria-hidden="true">↗</span></a>
+            <a href="https://wa.me/27749484794" target="_blank" rel="noopener noreferrer">
+                WhatsApp <span aria-hidden="true">↗</span>
+                <span class="sr-only">(opens in a new tab)</span>
             </a>
         </div>
 
     </div>
 
-    <div class="footer-watermark">WEB-VERSE</div>
+    <div class="footer-watermark" aria-hidden="true">WEB-VERSE</div>
 
     <div class="footer-bottom">
         <p>© 2026 Web-Verse Studio. All rights reserved.</p>
-        <a href="#home">BACK TO TOP ↑</a>
+        <a href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
         <span>DESIGNED WITH INTENTION.</span>
     </div>
 
 </footer>
 
-
 <script src="script.js"></script>
-
-    
 
 </body>
 </html>
