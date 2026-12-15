@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://webversestudio.netlify.app/sitemap.xml
